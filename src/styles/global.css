@@ -30,6 +30,7 @@ small { display:block; color:var(--muted); font-size:10px; }
 small:empty { display:none; }
 ul { margin:0; padding:0; list-style:none; }
 li::before { content:"- "; color:var(--muted); }
+li time { color:var(--muted); }
 footer { padding-top:0; color:var(--muted); font-size:12px; }
 footer a { color:inherit; }
 @media (max-width:560px) {
